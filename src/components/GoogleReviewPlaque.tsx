@@ -7,6 +7,7 @@ export function GoogleReviewPlaque() {
   return (
     <Section id="plaquinhas-google" className="bg-deep py-24 sm:py-32">
       <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+        <div className="order-2 lg:order-1">
         <Reveal>
           <Eyebrow>Reputação digital · NFC + QR Code</Eyebrow>
           <div className="mt-6 flex gap-1 text-yellow-400" aria-hidden="true">
@@ -22,6 +23,8 @@ export function GoogleReviewPlaque() {
             Quero mais avaliações no Google <ArrowUpRight className="size-5 shrink-0" />
           </a>
         </Reveal>
+        </div>
+        <div className="order-1 lg:order-2">
         <Reveal delay={150}>
           <img
             src="/file_000000009da0820e906bbab72d3a387d.png"
@@ -31,6 +34,7 @@ export function GoogleReviewPlaque() {
             decoding="async"
           />
         </Reveal>
+        </div>
       </div>
     </Section>
   );
