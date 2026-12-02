@@ -3,6 +3,7 @@ import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Problem } from "@/components/Problem";
 import { Solution } from "@/components/Solution";
+import { GoogleReviewPlaque } from "@/components/GoogleReviewPlaque";
 import { Services } from "@/components/Services";
 import { DraftToProduct } from "@/components/DraftToProduct";
 import { Portfolio } from "@/components/Portfolio";
@@ -73,6 +74,7 @@ function Index() {
         <Problem />
         <Solution />
         <Services />
+        <GoogleReviewPlaque />
         <DraftToProduct />
         <Portfolio />
         <FeaturedProject />
