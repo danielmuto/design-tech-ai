@@ -1,4 +1,4 @@
-import { ArrowUpRight, Star, Smartphone, QrCode } from "lucide-react";
+import { ArrowUpRight, Star } from "lucide-react";
 import { Section, Eyebrow } from "./Section";
 import { Reveal } from "./Reveal";
 import { whatsappUrl } from "@/lib/site";
@@ -23,11 +23,13 @@ export function GoogleReviewPlaque() {
           </a>
         </Reveal>
         <Reveal delay={150}>
-          <div className="rounded-3xl border border-line-dark p-6 sm:p-10">
-            <div className="flex items-center justify-center gap-6 py-10 text-mint" aria-hidden="true"><Smartphone className="size-16" /><QrCode className="size-16" /></div>
-            <h3 className="text-2xl font-bold text-foreground">Simples para seu cliente.</h3>
-            <p className="mt-3 text-foreground/70">Aproxime um celular compatível com NFC ou escaneie o QR Code para abrir o perfil do estabelecimento e deixar uma avaliação.</p>
-          </div>
+          <img
+            src="/file_000000009da0820e906bbab72d3a387d.png"
+            alt="Plaquinha de avaliações no Google com NFC e QR Code, cercada por estrelas douradas"
+            className="mx-auto h-auto w-full max-w-xl object-contain"
+            loading="lazy"
+            decoding="async"
+          />
         </Reveal>
       </div>
     </Section>
