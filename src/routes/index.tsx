@@ -74,11 +74,12 @@ function Index() {
         <Problem />
         <Solution />
         <Services />
-        <GoogleReviewPlaque />
+
         <DraftToProduct />
         <Portfolio />
         <FeaturedProject />
         <AiSection />
+        <GoogleReviewPlaque />
         <About />
         <Process />
         <ForWhom />
